@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+header {
+    background: #2d3748;
+    color: white;
+    padding: 2rem 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+nav a:hover {
+    opacity: 0.8;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 20px;
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 2rem;
+}
+
+main {
+    background: white;
+    padding: 2rem;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    border: 1px solid #e2e8f0;
+}
+
+main h1 {
+    color: #2d3748;
+    margin-bottom: 1.5rem;
+    font-size: 2.5rem;
+}
+
+main p {
+    margin-bottom: 1.5rem;
+    text-align: justify;
+}
+
+aside {9f9f9;
+    padding: 1.5rem;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    height: fit-content;
+    border: 1px solid #e2e8f0;
+}
+
+aside h3 {
+    color: #2d3748;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #cbd5e0
+    border-bottom: 2px solid #667eea;
+    padding-bottom: 0.5rem;
+}
+
+aside ul {
+    list-style: none;
+}
+
+aside li {
+    margin-bottom: 0.8rem;
+}
+
+    color: #4a5568;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+aside a:hover {
+    color: #2d3748;
+    color: #764ba2;
+}
+
+footer {
+    background: #2c3e50;
+    color: white;
+    padding: 2rem;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+.back-link {
+    display: inline-block;
+    margin: 1rem 0;
+    color: #667eea;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+    
+    .header-container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}

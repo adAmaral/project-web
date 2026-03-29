@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refatoração Semântica de HTML</title>
+    <link rel="stylesheet" href="exercicio-04.css">
+</head>
+<body>
+    <a href="index.html" class="back-link">← Voltar</a>
+    
+    <div class="container">
+        <h1>✨ Refatoração Semântica de HTML</h1>
+        
+        <div class="highlights">
+            <h2>O que foi melhorado:</h2>
+            <ul>
+                <li>Remoção de divs não semânticas desnecessárias</li>
+                <li>Uso de tags semânticas apropriadas (nav, article, section, footer, etc)</li>
+                <li>Estrutura mais lógica e compreensível</li>
+                <li>Melhor acessibilidade e SEO</li>
+                <li>Eliminação de spans e classes desnecessárias</li>
+            </ul>
+        </div>
+
+        <div class="comparison-title">📍 Seção 1: Navegação</div>
+        
+        <div class="comparison">
+            <div class="code-block">
+                <div class="code-header before">❌ NÃO SEMÂNTICO</div>
+                <pre><code>&lt;div id="x1"&gt;
+  &lt;div class="a b c"&gt;
+    &lt;span&gt;
+      &lt;span&gt;
+        &lt;a href="#" class="l1"&gt;
+          Home
+        &lt;/a&gt;
+      &lt;/span&gt;
+    &lt;/span&gt;
+    &lt;span&gt;
+      &lt;span&gt;
+        &lt;a href="#" class="l2"&gt;
+          Serviços
+        &lt;/a&gt;
+      &lt;/span&gt;
+    &lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+            </div>
+            
+            <div class="code-block">
+                <div class="code-header after">✅ SEMÂNTICO</div>
+                <pre><code>&lt;nav&gt;
+  &lt;ul&gt;
+    &lt;li&gt;
+      &lt;a href="/"&gt;
+        Home
+      &lt;/a&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;a href="/servicos"&gt;
+        Serviços
+      &lt;/a&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;</code></pre>
+            </div>
+        </div>
+        
+        <div class="improvements">
+            <h3>🎯 Melhorias na Seção 1:</h3>
+            <ul>
+                <li><strong>&lt;nav&gt;</strong> - Tag semântica específica para navegação</li>
+                <li><strong>&lt;ul&gt; e &lt;li&gt;</strong> - Lista semântica para itens de navegação</li>
+                <li>Eliminadas spans aninhadas desnecessárias</li>
+                <li>Classes genéricas "a b c", "l1", "l2" removidas (use CSS/BEM)</li>
+                <li>Removido id genérico "x1"</li>
+            </ul>
+        </div>
+
+        <div class="comparison-title">📍 Seção 2: Artigo/Conteúdo</div>
+        
+        <div class="comparison">
+            <div class="code-block">
+                <div class="code-header before">❌ NÃO SEMÂNTICO</div>
+                <pre><code>&lt;div id="x2"&gt;
+  &lt;div class="wrapper"&gt;
+    &lt;div class="box"&gt;
+      &lt;div class="post"&gt;
+        &lt;div class="inner"&gt;
+          &lt;div&gt;
+            &lt;h1 class="t t1"&gt;
+              Título
+            &lt;/h1&gt;
+          &lt;/div&gt;
+          &lt;div&gt;
+            &lt;p class="txt"&gt;
+              Texto do post
+            &lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+            </div>
+            
+            <div class="code-block">
+                <div class="code-header after">✅ SEMÂNTICO</div>
+                <pre><code>&lt;article&gt;
+  &lt;header&gt;
+    &lt;h1&gt;Título&lt;/h1&gt;
+  &lt;/header&gt;
+  &lt;section&gt;
+    &lt;p&gt;Texto do post&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/article&gt;</code></pre>
+            </div>
+        </div>
+        
+        <div class="improvements">
+            <h3>🎯 Melhorias na Seção 2:</h3>
+            <ul>
+                <li><strong>&lt;article&gt;</strong> - Indica conteúdo independente/artigo</li>
+                <li><strong>&lt;header&gt;</strong> - Container semântico para cabeçalho do artigo</li>
+                <li><strong>&lt;section&gt;</strong> - Agrupa conteúdo relacionado logicamente</li>
+                <li>Eliminados 5 divs aninhadas desnecessárias (wrapper, box, post, inner, div vazio)</li>
+                <li>Classes genéricas "t", "t1", "txt" removidas (use CSS apropriado)</li>
+            </ul>
+        </div>
+
+        <
+        <div class="comparison">
+            <div class="code-block">
+                <div class="code-header before">❌ NÃO SEMÂNTICO</div>
+                <pre><code>&lt;div id="x3"&gt;
+  &lt;div class="f1 f2"&gt;
+    &lt;div&gt;
+      &lt;span&gt;
+        &lt;p class="r"&gt;
+          Roda vrum vrum
+        &lt;/p&gt;
+      &lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+            </div>
+            
+            <div class="code-block">
+                <div class="code-header after">✅ SEMÂNTICO</div>
+                <pre><code>&lt;footer&gt;
+  &lt;p&gt;
+    Roda vrum vrum
+  &lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+            </div>
+        </div>
+        
+        <div class="improvements">
+            <h3>🎯 Melhorias na Seção 3:</h3>
+            <ul>
+                <li><strong>&lt;footer&gt;</strong> - Tag semântica para rodapé</li>
+                <li>Eliminado div vazio e span desnecessária</li>
+                <li>Estrutura simplificada mantendo o significado</li>
+                <li>Classes fora do padrão "f1", "f2", "r" removidas</li>
+            </ul>
+        </div>
+
+        <div class="highlights" style="margin-top: 3rem;">
+            <h2>📚 Tags Semânticas Utilizadas:</h2>
+            
+            <div class="tag-explain">
+                <strong>&lt;nav&gt;</strong> - Define uma seção de navegação com links principais
+            </div>
+            
+            <div class="tag-explain">
+                <strong>&lt;article&gt;</strong> - Define um conteúdo independente e autossuficiente (post, notícia, comentário)
+            </div>
+            
+            <div class="tag-explain">
+                <strong>&lt;header&gt;</strong> - Define o cabeçalho de um documento ou seção (não confundir com &lt;head&gt;)
+            </div>
+            
+            <div class="tag-explain">
+                <strong>&lt;footer&gt;</strong> - Define o rodapé de um documento ou seção
+            </div>
+            
+            <div class="tag-explain">
+                <strong>&lt;section&gt;</strong> - Define uma seção temática de conteúdo
+            </div>
+            
+            <div class="tag-explain">
+                <strong>&lt;ul&gt; e &lt;li&gt;</strong> - Listas não numeradas (melhor que divs para navegação)
+            </div>
+        </div>
+
+        <div class="highlights">
+            <h2>✅ Benefícios da Refatoração:</h2>
+            <ul>
+                <li><strong>SEO Melhorado:</strong> Mecanismos de busca entendem melhor a estrutura</li>
+                <li><strong>Acessibilidade:</strong> Leitores de tela interpretam corretamente o conteúdo</li>
+                <li><strong>Manutenibilidade:</strong> Código mais legível e fácil de manter</li>
+                <li><strong>Semântica:</strong> HTML comunica significado, não apenas apresentação</li>
+                <li><strong>Redução de código:</strong> Menos elementos = páginas mais leves</li>
+                <li><strong>Compatibilidade:</strong> Melhor suporte em navegadores antigos</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Refatoração Semântica | Exercício de HTML Semântico</p>
+    </footer>
+</body>
+</html>
