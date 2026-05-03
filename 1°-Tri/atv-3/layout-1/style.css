@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    color: #111827;
+}
+
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 24px;
+    background: #ffffff;
+    border-bottom: 2px dashed #9ca3af;
+}
+
+.slot {
+    border: 2px solid #2563eb;
+    border-radius: 18px;
+    padding: 18px;
+    background: #ffffff;
+}
+
+.logo {
+    font-weight: 700;
+    min-width: 120px;
+}
+
+.main-nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    flex: 1;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #111827;
+    font-weight: 600;
+}
+
+.header-actions {
+    display: flex;
+    gap: 12px;
+}
+
+button,
+.hero-buttons button {
+    border: 2px solid #2563eb;
+    border-radius: 12px;
+    padding: 14px 20px;
+    cursor: pointer;
+    background: transparent;
+    font-weight: 700;
+}
+
+button.primary {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.hero-layout {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 32px 24px;
+}
+
+.hero-copy {
+    flex: 1 1 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hero-copy h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    line-height: 1.1;
+}
+
+.hero-copy p {
+    margin: 0;
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+.hero-visual {
+    flex: 1 1 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 420px;
+    background: #e5e7eb;
+}
+
+.visual-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #111827;
+}
+
+@media (max-width: 900px) {
+    .hero-layout {
+        flex-direction: column;
+    }
+}

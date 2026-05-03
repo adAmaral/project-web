@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: #f8fafc;
+}
+
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 22px 24px;
+    background: rgba(255, 255, 255, 0.05);
+    border-bottom: 2px dashed rgba(255, 255, 255, 0.15);
+}
+
+.slot {
+    border: 2px solid rgba(248, 250, 252, 0.4);
+    border-radius: 18px;
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.logo {
+    font-weight: 700;
+    min-width: 100px;
+}
+
+.main-nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    flex: 1;
+}
+
+.main-nav a {
+    color: #f8fafc;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.header-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+button {
+    border: 2px solid rgba(248, 250, 252, 0.6);
+    background: transparent;
+    color: #f8fafc;
+    border-radius: 12px;
+    padding: 12px 18px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+button.primary {
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+.trending-page {
+    max-width: 1200px;
+    margin: 32px auto;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.trending-section,
+.benefits-section {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.trending-row {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(170px, 1fr);
+    gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.trending-card {
+    min-height: 260px;
+    border: 2px dashed #93c5fd;
+    border-radius: 22px;
+    background: #1f2937;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.benefits-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.benefit-card {
+    flex: 1 1 200px;
+    min-height: 200px;
+    border: 2px dashed #34d399;
+    border-radius: 22px;
+    background: #111827;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 900px) {
+    .trending-row {
+        grid-auto-flow: row;
+        grid-template-columns: 1fr;
+    }
+
+    .benefits-row {
+        grid-template-columns: 1fr;
+    }
+}
